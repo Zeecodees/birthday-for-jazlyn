@@ -49,7 +49,7 @@ export class Level1Critters {
   private birdTail: THREE.Mesh | null = null;
 
   private speechLines = [
-    "Go Aafraa!",
+    "Go Jazlyn!",
     "You got this!",
     "Find the door!",
     "Hehe, keep going!",

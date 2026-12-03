@@ -1,30 +1,35 @@
+import { getAssetUrl } from '../utils/paths';
+
 export const GAME_CONFIG = {
   // Background Music Configuration
   music: {
     songTitle: "Level 1 Song",
-    songFileUrl: "/audio/level 1 song.mp3",
+    songFileUrl: getAssetUrl("audio/level 1 song.mp3"),
     volume: 0.30, // 25-35% as requested
   },
 
   // Birthday Letter Configuration (Easily customizable for personal messages)
   letter: {
     recipientName: "",
-    title: "Happy Birthday, Aafraa",
-    dateText: "A Very Special Day on a silly island lol",
+    greeting: "Hey Jazlyn,",
+    title: "",
+    dateText: "",
     paragraphs: [
-      "Yeah, yeah, I know it’s been so long and honestly, I seriously don’t even know what to say or how to say it. I don’t know what I’m supposed to do right now. I’m just… blank. There are so many things in my mind, so many things I want to tell you, but somehow, when it comes to actually putting them into words, I have nothing.",
-      "Anyway, I just want you to be happy. That’s honestly all I want. I wanna see you smiling, laughing, and enjoying yourself. Please be happy, okay? That’s why I made all of this—for you. Just to make you smile, to make you happy, and to remind you that I’m here for you. I’m here, and I always will be.",
-      "I miss you. A lot. I don’t even know how to properly describe how much I miss you. I have so many things to say, so many things I want to share with you. I hope you’re doing great in your exams, in life, and in everything else. I hope everything is okay. I hope you’re eating well, taking care of yourself, and getting enough rest too:)",
-      "And honestly, I feel so lucky that I met you. I’m so lucky that I got to know you, talk to you, and share so many beautiful moments together. We’ve had so many memories together, and I genuinely love every single one of them. I love our conversations, our stupid little moments, the laughs, the arguments, everything. They all mean a lot to me.",
-      "I love you so much. And I love you the way you love your cat,and love the way you love your cat nd the way you take care of her, and how sweet you can be with the things you love. You really are such a sweet person. Yeah, you can be harsh with me sometimes, but honestly, I don’t care. I know you’ll be okay, and I want you to know that none of this is your fault. You didn’t do anything wrong. And no, I don’t hate you, okay? Never.",
-      "Maybe you hate me sometimes, and honestly that’s okay too. I kinda like it. The way you get annoyed at me is weirdly cute and adorable. So yeah, keep being you. Keep going. You still have so many things to do, so many dreams to chase, and I know you’ll achieve them. I’m genuinely proud of you, okay? Don’t ever forget that.",
-      "I hope you like the watermelons and the cake. I honestly don’t even know how they turned out or whether you’ll actually like them, but I genuinely tried my best. I’m not an artist, okay? So please deal with whatever the hell I managed to make. Hahaha. But I made all of it for you, and that’s what matters to me. I just wanted to give you something that came from me and hopefully put a little smile on your face.",
-      "I hope your birthday goes amazingly. I hope you smile a lot today. I hope you have the best day, because you deserve it.",
-      "Happy Birthday, Aafraa <3",
-      "Muahhh."
+      "Yeah, yeah, I know it's been so long, and honestly, I seriously don't even know what to say or how to say it. I don't know what I'm supposed to do right now. I'm just... blank. There are so many things in my mind, so many things I want to tell you, but somehow, when it comes to actually putting them into words, I have nothing. I guess some feelings are just too difficult to explain.",
+      "Anyway, today is your day, and more than anything, I just want you to be happy. I wanna see you smiling, laughing, being your silly little self and enjoying every bit of your day. Please be happy, okay? You deserve so many beautiful things in life. That's honestly why I made all of this for you. Just to make you smile, even if it's only for a little while. I wanted to do something special for you, something that could remind you how precious you are.",
+      "I miss you. A lot. I don't even know how to properly describe how much. There are so many things I want to tell you, so many random things I want to share, and so many little moments I wish I could experience with you again. I hope you're doing great in your exams, in life, and in everything else. I hope things are going well for you. I hope you're eating properly, taking care of yourself, getting enough rest and not stressing yourself too much. And please don't forget to smile, you idiot. :)",
+      "And honestly, I feel so lucky that I met you. I'm so lucky that I got to know you, talk to you and share so many beautiful moments together. We've made so many memories, and I genuinely cherish every single one of them. Our conversations, our stupid little moments, the laughs, the arguments, the random games, the movies and all those silly things we used to do. I don't think you realise how much those little things mean to me. They might seem ordinary, but they're some of my favourite memories.",
+      "I love you so much, and I hope you never doubt how special you are. You're genuinely such a sweet, charming and wonderful person, even though you can be an absolute headache sometimes. Hahaha. But that's you, and I wouldn't want you to stop being yourself. I hope you never feel like you have to change who you are to make yourself lovable. You're allowed to be silly, annoying, emotional, dramatic and everything in between. You deserve to be loved in every version of yourself.",
+      "And please, keep going. You still have so many things to do, so many dreams to chase and so many beautiful experiences waiting for you. I hope you get everything you've ever wished for. I hope you become the person you've always wanted to be. I hope life surprises you with the kind of happiness you never even knew you needed. And whenever things get difficult, I hope you remember how capable and strong you are. I'm genuinely proud of you, okay? Don't ever forget that.",
+      "I hope you like the watermelons and the cake. I honestly don't even know how they turned out or whether you'll actually like them, but I genuinely tried my best. I'm not an artist, okay? So please deal with whatever the hell I managed to make. Hahaha. But I made all of it for you, and that's what matters to me. Every little thing was made with so much love, and I just wanted to give you something that came from me.",
+      "I hope this birthday brings you endless smiles, unexpected happiness, beautiful memories and everything your little heart wishes for. I hope you laugh until your stomach hurts, eat lots of cake, get spoiled with affection and have absolutely no reason to be sad today.",
+      "And lastly, I just want you to know that I'm really glad you exist. Somewhere in this ridiculously huge world, there is a person named Jazlyn who makes ordinary things feel a little more special. And I'm really, really glad I got to know her.",
+      "**Happy Birthday, Jazlyn. <3**",
+      "I hope you have the prettiest birthday ever.",
+      "Muahhhhh. Take care of yourself, you little idiot. 🤍"
     ],
-    closing: "I adore you more than I know how to put into words.",
-    signature: "Your idiot",
+    closing: "",
+    signature: "",
   },
 
   // Physics & Gameplay Tuning

@@ -60,7 +60,7 @@ export const HUD: React.FC<HUDProps> = ({
           : "Pick up Psyduck and throw it down the lane to knock down all 10 pins!";
       case GameLevel.LEVEL3_EXPLORATION:
         if (candlesBlown) {
-          return "All candles blown out! Happy Birthday Aafraa look at the sky fireworks for you !";
+          return "All candles blown out! Happy Birthday Jazlyn look at the sky fireworks for you !";
         }
         if (isBirthdayRevealed) {
           return "🎂 blow out the candles bae!";
@@ -239,7 +239,7 @@ export const HUD: React.FC<HUDProps> = ({
           </div>
           <div className="grid grid-cols-2 gap-y-1.5 gap-x-3 text-slate-300">
             <span className="font-semibold text-white">W A S D</span>
-            <span>Move Aafraa</span>
+            <span>Move Jazlyn</span>
             <span className="font-semibold text-white">Mouse</span>
             <span>Orbit Camera</span>
             <span className="font-semibold text-white">Click Canvas</span>

@@ -1,4 +1,5 @@
 import { GAME_CONFIG } from '../config/gameConfig';
+import { getAssetUrl } from '../utils/paths';
 
 /**
  * Web Audio API synthesizer & audio management system for sound effects,
@@ -85,7 +86,7 @@ class SoundSystem {
     this.isMainThemePlaying = true;
     this.initContext();
 
-    const rawUrl = GAME_CONFIG.music.songFileUrl;
+    const rawUrl = getAssetUrl(GAME_CONFIG.music.songFileUrl);
     const songUrl = rawUrl ? encodeURI(rawUrl) : '';
 
     // First attempt to load and play user-supplied audio file
@@ -790,17 +791,17 @@ class SoundSystem {
     {
       id: 'change-song-1',
       title: 'Change Song 1',
-      fileUrl: '/assets/change-song-1.mp3',
+      fileUrl: getAssetUrl('assets/change-song-1.mp3'),
     },
     {
       id: 'change-song-2',
       title: 'Change Song 2',
-      fileUrl: '/assets/change-song-2.mp3',
+      fileUrl: getAssetUrl('assets/change-song-2.mp3'),
     },
     {
       id: 'change-song-3',
       title: 'Change Song 3',
-      fileUrl: '/assets/change-song-3.mp3',
+      fileUrl: getAssetUrl('assets/change-song-3.mp3'),
     },
   ];
 
@@ -837,9 +838,10 @@ class SoundSystem {
 
     this.isBenchMusicPlaying = true;
 
-    if (typeof window !== 'undefined' && track.fileUrl) {
+    const resolvedUrl = getAssetUrl(track.fileUrl);
+    if (typeof window !== 'undefined' && resolvedUrl) {
       try {
-        const audio = new Audio(track.fileUrl);
+        const audio = new Audio(resolvedUrl);
         audio.loop = true;
         audio.volume = this.muted ? 0 : this.benchVolume;
         this.benchAudio = audio;

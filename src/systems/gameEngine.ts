@@ -1193,7 +1193,7 @@ export class GameEngine {
               psyduckDialogue.triggerSpecific("Happy birthday to you...", this.level3.companion.getHeadWorldPosition(), 2.5);
 
               setTimeout(() => {
-                psyduckDialogue.triggerSpecific("Happy birthday to you..dear aafraa", this.level3.companion.getHeadWorldPosition(), 2.5);
+                psyduckDialogue.triggerSpecific("Happy birthday to you..dear Jazlyn", this.level3.companion.getHeadWorldPosition(), 2.5);
 
                 setTimeout(() => {
                   psyduckDialogue.triggerSpecific(" you are so special to me :3", this.level3.companion.getHeadWorldPosition(), 3.0);

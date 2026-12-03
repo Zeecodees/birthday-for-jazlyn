@@ -95,7 +95,7 @@ const DIALOGUE_LINES: Record<DialogueCategory, string[]> = {
     "You came back.",
     "atleast i can hangout wiht you here",
     "You're my favorite cake.",
-    "Are we going somewhere fun?",
+    
     "I'm glad you're here.",
     "You're doing pretty good and im so proud of you",
     "I like this place specially with you",

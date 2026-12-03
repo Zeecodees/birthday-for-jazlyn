@@ -49,27 +49,50 @@ export const LetterModal: React.FC<LetterModalProps> = ({
               <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#d9534f] to-[#b52b27] flex items-center justify-center text-white shadow-xl border-2 border-[#fff3cd] mb-3.5">
                 <Heart size={30} className="fill-current animate-pulse" />
               </div>
-              <span className="text-xs sm:text-sm uppercase tracking-widest text-[#a67c52] font-sans font-bold">
-                {letter.dateText}
-              </span>
-              <h1 className="text-3xl sm:text-4xl font-extrabold text-[#3e2723] mt-2 tracking-tight">
-                {letter.title}
-              </h1>
+              {letter.dateText ? (
+                <span className="text-xs sm:text-sm uppercase tracking-widest text-[#a67c52] font-sans font-bold">
+                  {letter.dateText}
+                </span>
+              ) : null}
+              {letter.title ? (
+                <h1 className="text-3xl sm:text-4xl font-extrabold text-[#3e2723] mt-2 tracking-tight">
+                  {letter.title}
+                </h1>
+              ) : null}
             </div>
 
             {/* Big, Clearly Readable Letter Body */}
             <div className="space-y-6 text-lg sm:text-xl leading-relaxed text-[#422c1d] px-2 sm:px-6">
-              {letter.recipientName ? (
+              {letter.greeting ? (
+                <p className="font-bold text-xl sm:text-2xl text-[#2c1810]">
+                  {letter.greeting}
+                </p>
+              ) : letter.recipientName ? (
                 <p className="font-bold text-xl sm:text-2xl text-[#2c1810]">
                   Dearest {letter.recipientName},
                 </p>
               ) : null}
 
-              {letter.paragraphs.map((paragraph, index) => (
-                <p key={index} className="text-justify indent-6 font-medium">
-                  {paragraph}
-                </p>
-              ))}
+              {letter.paragraphs.map((paragraph, index) => {
+                const isBoldLine =
+                  paragraph.startsWith('**') &&
+                  paragraph.endsWith('**') &&
+                  paragraph.length > 4;
+
+                if (isBoldLine) {
+                  return (
+                    <p key={index} className="font-bold text-[#2c1810]">
+                      {paragraph.slice(2, -2)}
+                    </p>
+                  );
+                }
+
+                return (
+                  <p key={index} className="text-justify indent-6 font-medium">
+                    {paragraph}
+                  </p>
+                );
+              })}
 
               {(letter.closing || letter.signature) ? (
                 <div className="pt-6 border-t-2 border-[#f0dfc8]">
